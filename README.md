@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1f4068,100:2e7d32&height=190&section=header&text=Krishna%20(%40Krishsolders)&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Robotics%20%26%20Control%20Systems%20Developer&descAlignY=60&descSize=18&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1f4068,100:2e7d32&height=190&section=header&text=Krishna%20(%40Krishsolders)&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Robotics%20%26%20Control%20Systems%20Developer&descAlignY=60&descSize=18&animation=fadeIn" alt="head banner" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/Krishsolders">
